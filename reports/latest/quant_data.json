@@ -1,29 +1,33 @@
 {
-  "spot": {},
+  "spot": {
+    "price": 1392.63,
+    "change_24h": -12.582997646564397,
+    "volume_24h": 36880200263.586464
+  },
   "regime": {
-    "regime": "HIGH",
-    "vol_1h_pct": 127.64,
-    "vol_4h_pct": 153.72,
-    "vol_24h_pct": 129.24,
-    "primary_vol_pct": 129.24,
-    "atr": 4.36,
-    "timestamp": "2026-12-04T21:52:53.735992"
+    "regime": "EXTREME",
+    "vol_1h_pct": 205.41,
+    "vol_4h_pct": 208.73,
+    "vol_24h_pct": 277.15,
+    "primary_vol_pct": 277.15,
+    "atr": 3.68,
+    "timestamp": "2026-12-05T03:26:20.505887"
   },
   "lp": {
-    "regime": "HIGH",
-    "range_pct": 20.0,
-    "lower_price": 1202.56,
-    "upper_price": 1803.84,
-    "recommendation": "HOLD",
-    "il_at_boundary_pct": -0.41,
-    "fee_apy": 79.7,
-    "net_expected_return_pct": 79.3,
-    "tvl_used": 1717.3,
-    "current_price": 1503.2,
-    "timestamp": "2026-12-04T21:52:53.736144"
+    "regime": "EXTREME",
+    "range_pct": 35.0,
+    "lower_price": 905.21,
+    "upper_price": 1880.05,
+    "recommendation": "AVOID",
+    "note": "EXTREME volatility \u2014 LP positions likely to suffer heavy IL. Avoid.",
+    "fee_apy": 0.0,
+    "il_at_boundary_pct": 0.0,
+    "net_expected_return_pct": 0.0,
+    "current_price": 1392.63,
+    "timestamp": "2026-12-05T03:26:20.505900"
   },
   "strength": {
-    "score": 43,
+    "score": 35,
     "signal": "WAIT",
     "raw_signal": "WAIT",
     "regime_filtered": false,
@@ -32,7 +36,7 @@
       "macd": 5,
       "bb": 10,
       "volume": 10,
-      "regime": 8
+      "regime": 0
     },
     "sushiswap_context": "ETH/USDC \u2014 hold current positions; monitor funding rate"
   }
