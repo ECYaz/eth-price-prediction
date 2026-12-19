@@ -1,0 +1,188 @@
+{
+  "trend_analysis": {
+    "trend": "BULL MARKET",
+    "confidence": "HIGH",
+    "ma_alignment": "neutral",
+    "price_action": "bullish",
+    "momentum": "bullish",
+    "rsi": 73.50439671327668,
+    "macd_signal": "bullish"
+  },
+  "support_resistance": {
+    "current_price": 1563.0,
+    "resistance": [
+      1591.885,
+      1661.5
+    ],
+    "support": [
+      1531.61,
+      1475.48,
+      1444.0700000000002
+    ],
+    "nearest_resistance": 1591.885,
+    "nearest_support": 1531.61
+  },
+  "trading_signal": {
+    "signal": "WAIT",
+    "action": "WAIT - No clear entry signal",
+    "confidence": "LOW",
+    "scores": {
+      "buy": 6,
+      "sell": 4,
+      "short": 1
+    },
+    "trend_context": "BULL MARKET",
+    "entry": 1563.0,
+    "stop_loss": 1531.61,
+    "target": 1591.88,
+    "risk_reward": 0.92,
+    "reasoning": "Market trend: BULL MARKET. RSI overbought at 73.5. MACD bullish crossover. Price near upper Bollinger Band. Support at $1531.61 (2.0% below). Resistance at $1591.88 (1.8% above)\n\n\u26a0\ufe0f Original BUY signal filtered out due to poor Risk:Reward ratio (0.92 < 1.5 minimum)\n\nYou are currently OUT OF TRADE. No clear entry opportunity. Wait for a better setup.",
+    "user_context": {
+      "trade_status": "OUT_OF_TRADE",
+      "position": {
+        "entry_price": 0,
+        "position_size": 0,
+        "entry_time": null,
+        "type": "LONG"
+      },
+      "last_updated": null,
+      "notes": "Set trade_status to IN_TRADE when you enter a position, OUT_OF_TRADE when you exit"
+    },
+    "derivatives_data": {
+      "funding_rate": 6.76291470433e-05,
+      "open_interest": 11547896379.440016,
+      "long_short_ratio": null,
+      "fear_greed_index": 12,
+      "fear_greed_classification": "Extreme Fear"
+    }
+  },
+  "market_filters": {
+    "trend": "down",
+    "trend_strength": 0.20145181119823485,
+    "ma_200": 1578.9036500000002,
+    "near_sr": false,
+    "sr_levels": [
+      2492.8673,
+      2701.3735,
+      1658.8425,
+      1450.3363,
+      2254.5745
+    ]
+  },
+  "derivatives_context": {
+    "funding_rate": 6.76291470433e-05,
+    "open_interest": 11547822543.785416,
+    "long_short_ratio": null,
+    "fear_greed_index": 12,
+    "fear_greed_classification": "Extreme Fear"
+  },
+  "defi_signals": {
+    "uniswap_v3": {
+      "optimal_range_1sigma": [
+        1523.69,
+        1602.31
+      ],
+      "optimal_range_2sigma": [
+        1484.37,
+        1641.63
+      ],
+      "projected_fee_apy": null,
+      "il_at_10pct": 0.113,
+      "il_at_20pct": 0.414,
+      "il_at_30pct": 0.854,
+      "tvl_usd": 0,
+      "fees_24h_usd": 0,
+      "recommendation": "WAIT"
+    },
+    "sushiswap": {
+      "tvl_usd": null,
+      "volume_24h_usd": null,
+      "fees_24h_usd": null
+    },
+    "protocol_comparison": {
+      "uniswap_v3_apy": 0,
+      "sushiswap_apy": null,
+      "better_protocol": "UNISWAP_V3",
+      "better_apy": 0
+    },
+    "fear_greed_value": 12,
+    "fear_greed_label": "Extreme Fear",
+    "gas_gwei": null,
+    "gas_label": "LOW",
+    "onchain_momentum": "BULLISH"
+  },
+  "onchain_context": {
+    "gas": {
+      "safe_gas_gwei": null,
+      "propose_gas_gwei": null,
+      "fast_gas_gwei": null,
+      "label": "LOW"
+    },
+    "uniswap_v3_pool": {
+      "token0_price": null,
+      "token1_price": null,
+      "liquidity": null,
+      "tick": null,
+      "tvl_usd": null,
+      "volume_24h_usd": null,
+      "fees_24h_usd": null,
+      "hour_data": []
+    },
+    "fear_greed": {
+      "value": 12,
+      "label": "Extreme Fear",
+      "history": [
+        {
+          "value": 12,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 10,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 8,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 6,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 5,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 6,
+          "label": "Extreme Fear"
+        },
+        {
+          "value": 7,
+          "label": "Extreme Fear"
+        }
+      ]
+    },
+    "eth_supply": {
+      "eth_burned_all_time": null,
+      "supply_change": null
+    },
+    "onchain_momentum": "BULLISH",
+    "fetched_at": "2026-12-19T16:41:16.820011Z"
+  },
+  "signal_score": {
+    "score": 100,
+    "signal": "BUY",
+    "confidence": "HIGH",
+    "obv_trend": "UP",
+    "stoch_rsi": 0.712,
+    "vwap": 1440.67,
+    "rsi_divergence": "NONE"
+  },
+  "kelly": {
+    "kelly_fraction": 0.25,
+    "kelly_pct": 25.0,
+    "win_rate": 0.55,
+    "win_loss_ratio": 1.5
+  },
+  "generated_at": "2026-12-19T16:41:17.035529+00:00"
+}
