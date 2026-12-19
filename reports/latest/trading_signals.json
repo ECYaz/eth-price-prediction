@@ -5,38 +5,38 @@
     "ma_alignment": "neutral",
     "price_action": "bullish",
     "momentum": "bullish",
-    "rsi": 73.50439671327668,
+    "rsi": 64.73490455045734,
     "macd_signal": "bullish"
   },
   "support_resistance": {
-    "current_price": 1563.0,
+    "current_price": 1542.98,
     "resistance": [
       1591.885,
       1661.5
     ],
     "support": [
       1531.61,
-      1475.48,
-      1444.0700000000002
+      1444.0700000000002,
+      1412.925
     ],
     "nearest_resistance": 1591.885,
     "nearest_support": 1531.61
   },
   "trading_signal": {
     "signal": "WAIT",
-    "action": "WAIT - No clear entry signal",
-    "confidence": "LOW",
+    "action": "ENTER LONG POSITION - Good entry opportunity",
+    "confidence": "FILTERED",
     "scores": {
-      "buy": 6,
-      "sell": 4,
-      "short": 1
+      "buy": 8,
+      "sell": 0,
+      "short": 0
     },
     "trend_context": "BULL MARKET",
-    "entry": 1563.0,
+    "entry": 1542.98,
     "stop_loss": 1531.61,
     "target": 1591.88,
-    "risk_reward": 0.92,
-    "reasoning": "Market trend: BULL MARKET. RSI overbought at 73.5. MACD bullish crossover. Price near upper Bollinger Band. Support at $1531.61 (2.0% below). Resistance at $1591.88 (1.8% above)\n\n\u26a0\ufe0f Original BUY signal filtered out due to poor Risk:Reward ratio (0.92 < 1.5 minimum)\n\nYou are currently OUT OF TRADE. No clear entry opportunity. Wait for a better setup.",
+    "risk_reward": 4.3,
+    "reasoning": "Market trend: BULL MARKET. RSI neutral at 64.7. MACD bullish crossover. Price near upper Bollinger Band. Support at $1531.61 (0.7% below). Resistance at $1591.88 (3.2% above)\n\nYou are currently OUT OF TRADE. This is a good opportunity to enter a long position.",
     "user_context": {
       "trade_status": "OUT_OF_TRADE",
       "position": {
@@ -49,17 +49,20 @@
       "notes": "Set trade_status to IN_TRADE when you enter a position, OUT_OF_TRADE when you exit"
     },
     "derivatives_data": {
-      "funding_rate": 6.76291470433e-05,
-      "open_interest": 11547896379.440016,
+      "funding_rate": 2.43517780454e-05,
+      "open_interest": 11256920348.839819,
       "long_short_ratio": null,
       "fear_greed_index": 12,
       "fear_greed_classification": "Extreme Fear"
-    }
+    },
+    "filter_reasons": [
+      "Signal conflicts with down trend"
+    ]
   },
   "market_filters": {
     "trend": "down",
-    "trend_strength": 0.20145181119823485,
-    "ma_200": 1578.9036500000002,
+    "trend_strength": 0.43674177128010305,
+    "ma_200": 1577.4263999999998,
     "near_sr": false,
     "sr_levels": [
       2492.8673,
@@ -70,8 +73,8 @@
     ]
   },
   "derivatives_context": {
-    "funding_rate": 6.76291470433e-05,
-    "open_interest": 11547822543.785416,
+    "funding_rate": 2.43517780454e-05,
+    "open_interest": 11256920348.839819,
     "long_short_ratio": null,
     "fear_greed_index": 12,
     "fear_greed_classification": "Extreme Fear"
@@ -79,12 +82,12 @@
   "defi_signals": {
     "uniswap_v3": {
       "optimal_range_1sigma": [
-        1523.69,
-        1602.31
+        1505.29,
+        1580.67
       ],
       "optimal_range_2sigma": [
-        1484.37,
-        1641.63
+        1467.6,
+        1618.36
       ],
       "projected_fee_apy": null,
       "il_at_10pct": 0.113,
@@ -167,15 +170,15 @@
       "supply_change": null
     },
     "onchain_momentum": "BULLISH",
-    "fetched_at": "2026-12-19T16:41:16.820011Z"
+    "fetched_at": "2026-12-19T20:04:49.012195Z"
   },
   "signal_score": {
     "score": 100,
     "signal": "BUY",
     "confidence": "HIGH",
     "obv_trend": "UP",
-    "stoch_rsi": 0.712,
-    "vwap": 1440.67,
+    "stoch_rsi": 0.412,
+    "vwap": 1447.32,
     "rsi_divergence": "NONE"
   },
   "kelly": {
@@ -184,5 +187,5 @@
     "win_rate": 0.55,
     "win_loss_ratio": 1.5
   },
-  "generated_at": "2026-12-19T16:41:17.035529+00:00"
+  "generated_at": "2026-12-19T20:04:49.255765+00:00"
 }
