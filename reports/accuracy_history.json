@@ -218801,6 +218801,80 @@
       },
       "model_weights": {},
       "validated": false
+    },
+    {
+      "id": "2026-12-19T05:58:51.095691+00:00",
+      "prediction_time": "2026-12-19T05:58:51.095691+00:00",
+      "current_price": 1567.68,
+      "market_condition": "unknown",
+      "predictions": {
+        "15min": {
+          "timestamp": "2026-12-19T06:13:37.916231+00:00",
+          "ensemble_price": 1546.479335161192,
+          "models": {
+            "linear": 1562.5712289828982,
+            "polynomial": 1574.29854841166,
+            "random_forest": 1566.9054999999985,
+            "boosted": 1541.1153705539566
+          },
+          "weights": {
+            "lightgbm_xgboost": 0.75,
+            "linear": 0.25,
+            "polynomial": 0.0,
+            "ml_features": 0.0
+          }
+        },
+        "30min": {
+          "timestamp": "2026-12-19T06:28:37.916231+00:00",
+          "ensemble_price": 1546.7828542881048,
+          "models": {
+            "linear": 1563.785305490549,
+            "polynomial": 1583.1263940705358,
+            "random_forest": 1566.9054999999985,
+            "boosted": 1541.1153705539566
+          },
+          "weights": {
+            "lightgbm_xgboost": 0.75,
+            "linear": 0.25,
+            "polynomial": 0.0,
+            "ml_features": 0.0
+          }
+        },
+        "60min": {
+          "timestamp": "2026-12-19T06:58:37.916231+00:00",
+          "ensemble_price": 1547.3898925419303,
+          "models": {
+            "linear": 1566.2134585058507,
+            "polynomial": 1605.540691107803,
+            "random_forest": 1566.9054999999985,
+            "boosted": 1541.1153705539566
+          },
+          "weights": {
+            "lightgbm_xgboost": 0.75,
+            "linear": 0.25,
+            "polynomial": 0.0,
+            "ml_features": 0.0
+          }
+        },
+        "120min": {
+          "timestamp": "2026-12-19T07:58:37.916231+00:00",
+          "ensemble_price": 1548.6039690495809,
+          "models": {
+            "linear": 1571.0697645364537,
+            "polynomial": 1669.4037080603994,
+            "random_forest": 1566.9054999999985,
+            "boosted": 1541.1153705539566
+          },
+          "weights": {
+            "lightgbm_xgboost": 0.75,
+            "linear": 0.25,
+            "polynomial": 0.0,
+            "ml_features": 0.0
+          }
+        }
+      },
+      "model_weights": {},
+      "validated": false
     }
   ],
   "validations": [
