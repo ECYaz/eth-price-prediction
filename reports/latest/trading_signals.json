@@ -1,41 +1,43 @@
 {
   "trend_analysis": {
-    "trend": "BULL MARKET",
-    "confidence": "HIGH",
+    "trend": "BULLISH",
+    "confidence": "MEDIUM",
     "ma_alignment": "neutral",
     "price_action": "bullish",
     "momentum": "bullish",
-    "rsi": 74.43801616393583,
-    "macd_signal": "bullish"
+    "rsi": 59.83722776769513,
+    "macd_signal": "bearish"
   },
   "support_resistance": {
-    "current_price": 1546.09,
+    "current_price": 2008.68,
     "resistance": [
-      1591.885
+      2014.6599999999999,
+      2051.9066666666668,
+      2089.38
     ],
     "support": [
-      1530.8049999999998,
-      1444.0700000000002,
-      1412.925
+      1971.3449999999998,
+      1939.37,
+      1918.1666666666667
     ],
-    "nearest_resistance": 1591.885,
-    "nearest_support": 1530.8049999999998
+    "nearest_resistance": 2014.6599999999999,
+    "nearest_support": 1971.3449999999998
   },
   "trading_signal": {
     "signal": "WAIT",
-    "action": "ENTER LONG POSITION - Good entry opportunity",
-    "confidence": "FILTERED",
+    "action": "WAIT - No clear entry signal",
+    "confidence": "LOW",
     "scores": {
-      "buy": 8,
-      "sell": 2,
-      "short": 0
+      "buy": 4,
+      "sell": 4,
+      "short": 2
     },
-    "trend_context": "BULL MARKET",
-    "entry": 1546.09,
-    "stop_loss": 1530.8,
-    "target": 1591.88,
-    "risk_reward": 3.0,
-    "reasoning": "Market trend: BULL MARKET. RSI overbought at 74.4. MACD bullish crossover. Price near upper Bollinger Band. Support at $1530.80 (1.0% below). Resistance at $1591.88 (3.0% above)\n\nYou are currently OUT OF TRADE. This is a good opportunity to enter a long position.",
+    "trend_context": "BULLISH",
+    "entry": 1971.34,
+    "stop_loss": 1912.2,
+    "target": 2014.66,
+    "risk_reward": 0.73,
+    "reasoning": "Market trend: BULLISH. RSI neutral at 59.8. MACD bearish crossover. Support at $1971.34 (1.9% below). Resistance at $2014.66 (0.3% above)\n\nYou are currently OUT OF TRADE. No clear entry opportunity. Wait for a better setup.",
     "user_context": {
       "trade_status": "OUT_OF_TRADE",
       "position": {
@@ -48,32 +50,29 @@
       "notes": "Set trade_status to IN_TRADE when you enter a position, OUT_OF_TRADE when you exit"
     },
     "derivatives_data": {
-      "funding_rate": 3.37166884422e-05,
-      "open_interest": 11090006708.38752,
+      "funding_rate": 1.82830701258e-05,
+      "open_interest": 11217453953.686817,
       "long_short_ratio": null,
       "fear_greed_index": 13,
       "fear_greed_classification": "Extreme Fear"
-    },
-    "filter_reasons": [
-      "Signal conflicts with down trend"
-    ]
+    }
   },
   "market_filters": {
     "trend": "down",
-    "trend_strength": 0.3644793279912033,
-    "ma_200": 1574.7889000000002,
+    "trend_strength": 0.5114776600995452,
+    "ma_200": 2061.39795,
     "near_sr": false,
     "sr_levels": [
-      2492.8673,
-      2701.3735,
-      1658.8425,
-      1450.3363,
-      2254.5745
+      2959.8093,
+      3104.0581,
+      1950.0677,
+      3212.2447,
+      3320.4313
     ]
   },
   "derivatives_context": {
-    "funding_rate": 3.37166884422e-05,
-    "open_interest": 11090006708.38752,
+    "funding_rate": 1.81905710226e-05,
+    "open_interest": 11215890320.336016,
     "long_short_ratio": null,
     "fear_greed_index": 13,
     "fear_greed_classification": "Extreme Fear"
@@ -81,12 +80,12 @@
   "defi_signals": {
     "uniswap_v3": {
       "optimal_range_1sigma": [
-        1508.02,
-        1584.16
+        1952.32,
+        2065.04
       ],
       "optimal_range_2sigma": [
-        1469.95,
-        1622.23
+        1895.96,
+        2121.4
       ],
       "projected_fee_apy": null,
       "il_at_10pct": 0.113,
@@ -169,16 +168,16 @@
       "supply_change": null
     },
     "onchain_momentum": "BULLISH",
-    "fetched_at": "2026-12-20T04:01:30.454571Z"
+    "fetched_at": "2026-12-20T10:02:33.794844Z"
   },
   "signal_score": {
-    "score": 100,
+    "score": 90,
     "signal": "BUY",
     "confidence": "HIGH",
-    "obv_trend": "UP",
-    "stoch_rsi": 0.744,
-    "vwap": 1454.27,
-    "rsi_divergence": "NONE"
+    "obv_trend": "DOWN",
+    "stoch_rsi": 0.627,
+    "vwap": 1974.34,
+    "rsi_divergence": "BULLISH"
   },
   "kelly": {
     "kelly_fraction": 0.25,
@@ -186,5 +185,5 @@
     "win_rate": 0.55,
     "win_loss_ratio": 1.5
   },
-  "generated_at": "2026-12-20T04:01:30.639767+00:00"
+  "generated_at": "2026-12-20T10:02:33.974846+00:00"
 }
