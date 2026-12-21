@@ -1,39 +1,39 @@
 {
   "spot": {},
   "regime": {
-    "regime": "HIGH",
-    "vol_1h_pct": 105.25,
-    "vol_4h_pct": 90.97,
-    "vol_24h_pct": 102.62,
-    "primary_vol_pct": 102.62,
-    "atr": 2.33,
-    "timestamp": "2026-12-20T23:11:27.021193"
+    "regime": "MEDIUM",
+    "vol_1h_pct": 48.8,
+    "vol_4h_pct": 72.7,
+    "vol_24h_pct": 74.38,
+    "primary_vol_pct": 74.38,
+    "atr": 0.85,
+    "timestamp": "2026-12-21T04:34:04.274717"
   },
   "lp": {
-    "regime": "HIGH",
-    "range_pct": 20.0,
-    "lower_price": 1224.87,
-    "upper_price": 1837.31,
-    "recommendation": "HOLD",
-    "il_at_boundary_pct": -0.41,
-    "fee_apy": 81.7,
-    "net_expected_return_pct": 81.3,
-    "tvl_used": 1675.5,
-    "current_price": 1531.09,
-    "timestamp": "2026-12-20T23:11:27.021400"
+    "regime": "MEDIUM",
+    "range_pct": 10.0,
+    "lower_price": 1356.57,
+    "upper_price": 1658.03,
+    "recommendation": "ADD_LIQUIDITY",
+    "il_at_boundary_pct": -0.11,
+    "fee_apy": 1368.8,
+    "net_expected_return_pct": 1368.7,
+    "tvl_used": 200.0,
+    "current_price": 1507.3,
+    "timestamp": "2026-12-21T04:34:04.274887"
   },
   "strength": {
-    "score": 43,
-    "signal": "WAIT",
-    "raw_signal": "WAIT",
+    "score": 64,
+    "signal": "SHORT",
+    "raw_signal": "SHORT",
     "regime_filtered": false,
     "components": {
-      "rsi": 10,
-      "macd": 5,
+      "rsi": 9,
+      "macd": 20,
       "bb": 10,
       "volume": 10,
-      "regime": 8
+      "regime": 15
     },
-    "sushiswap_context": "ETH/USDC \u2014 hold current positions; monitor funding rate"
+    "sushiswap_context": "ETH/USDC \u2014 reduce LP exposure; ETH/WBTC \u2014 correlation sell pressure likely"
   }
 }
