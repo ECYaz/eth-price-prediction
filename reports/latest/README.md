@@ -1,7 +1,7 @@
 # Ethereum Price Prediction Report
 
-**Generated:** 2026-12-21 12:43:46 UTC  
-**Current Price:** $1491.62
+**Generated:** 2026-12-21 21:31:25 UTC  
+**Current Price:** $1473.23
 
 ---
 
@@ -11,13 +11,13 @@
 
 **Action:** WAIT - No clear entry signal  
 **Confidence:** LOW  
-**Market Trend:** BEAR MARKET
+**Market Trend:** BULLISH
 
 ### Market Metrics
 
 | Metric | Value |
 |:-------|:------|
-| **Current Price** | $1491.62 |
+| **Current Price** | $1473.23 |
 | **Trend** | NEUTRAL |
 | **RSI (14)** | 50.00 (NEUTRAL) |
 | **MACD** | NEUTRAL |
@@ -29,10 +29,10 @@
 
 | Time Horizon | Predicted Price | Change | Target Time |
 |:-------------|:----------------|:-------|:------------|
-| **15min** | $1495.20 | +0.24% | 2026-12-21T12:58:48.927961+00:00 |
-| **30min** | $1495.30 | +0.25% | 2026-12-21T13:13:48.927961+00:00 |
-| **60min** | $1495.49 | +0.26% | 2026-12-21T13:43:48.927961+00:00 |
-| **120min** | $1495.88 | +0.29% | 2026-12-21T14:43:48.927961+00:00 |
+| **15min** | $1480.28 | +0.48% | 2026-12-21T21:46:28.618470+00:00 |
+| **30min** | $1480.21 | +0.47% | 2026-12-21T22:01:28.618470+00:00 |
+| **60min** | $1480.07 | +0.46% | 2026-12-21T22:31:28.618470+00:00 |
+| **120min** | $1479.78 | +0.44% | 2026-12-21T23:31:28.618470+00:00 |
 
 ---
 
@@ -40,28 +40,28 @@
 
 ### Market Trend Assessment
 
-**Overall Trend:** BEAR MARKET (Confidence: HIGH)
+**Overall Trend:** BULLISH (Confidence: MEDIUM)
 
 **Trend Components:**
 - Moving Average Alignment: Neutral
-- Price Action: Bearish
-- Momentum: Bearish
-- RSI: 30.40
+- Price Action: Bullish
+- Momentum: Bullish
+- RSI: 59.84
 - MACD: Bearish
 
 ### Support and Resistance Levels
 
-**Current Price:** $1491.58
+**Current Price:** $2008.68
 
 **Resistance Levels:**
-- R1: $1499.23 (+0.51%)
-- R2: $1516.96 (+1.70%)
-- R3: $1541.45 (+3.34%)
+- R1: $2014.66 (+0.30%)
+- R2: $2051.91 (+2.15%)
+- R3: $2089.38 (+4.02%)
 
 **Support Levels:**
-- S1: $1481.01 (-0.71%)
-- S2: $1444.07 (-3.19%)
-- S3: $1412.92 (-5.27%)
+- S1: $1971.34 (-1.86%)
+- S2: $1939.37 (-3.45%)
+- S3: $1918.17 (-4.51%)
 
 ### Trading Signal
 
@@ -86,16 +86,12 @@
 - :
 -  
 - B
-- E
-- A
-- R
--  
-- M
-- A
-- R
-- K
-- E
-- T
+- U
+- L
+- L
+- I
+- S
+- H
 - .
 -  
 - R
@@ -113,10 +109,10 @@
 - a
 - t
 -  
-- 3
-- 0
+- 5
+- 9
 - .
-- 4
+- 8
 - .
 -  
 - M
@@ -143,39 +139,6 @@
 - r
 - .
 -  
-- P
-- r
-- i
-- c
-- e
--  
-- n
-- e
-- a
-- r
--  
-- l
-- o
-- w
-- e
-- r
--  
-- B
-- o
-- l
-- l
-- i
-- n
-- g
-- e
-- r
--  
-- B
-- a
-- n
-- d
-- .
--  
 - S
 - u
 - p
@@ -189,17 +152,17 @@
 -  
 - $
 - 1
-- 4
-- 8
+- 9
+- 7
 - 1
 - .
-- 0
-- 1
+- 3
+- 4
 -  
 - (
-- 0
+- 1
 - .
-- 7
+- 9
 - %
 -  
 - b
@@ -225,18 +188,18 @@
 - t
 -  
 - $
+- 2
+- 0
 - 1
 - 4
-- 9
-- 9
 - .
-- 2
-- 3
+- 6
+- 6
 -  
 - (
 - 0
 - .
-- 5
+- 3
 - %
 -  
 - a
@@ -244,98 +207,6 @@
 - o
 - v
 - e
-- )
-- 
-
-- 
-
-- ⚠
-- ️
--  
-- O
-- r
-- i
-- g
-- i
-- n
-- a
-- l
--  
-- S
-- H
-- O
-- R
-- T
--  
-- s
-- i
-- g
-- n
-- a
-- l
--  
-- f
-- i
-- l
-- t
-- e
-- r
-- e
-- d
--  
-- o
-- u
-- t
--  
-- d
-- u
-- e
--  
-- t
-- o
--  
-- p
-- o
-- o
-- r
--  
-- R
-- i
-- s
-- k
-- :
-- R
-- e
-- w
-- a
-- r
-- d
--  
-- r
-- a
-- t
-- i
-- o
--  
-- (
-- 1
-- .
-- 3
-- 8
--  
-- <
--  
-- 1
-- .
-- 5
--  
-- m
-- i
-- n
-- i
-- m
-- u
-- m
 - )
 - 
 
@@ -428,9 +299,9 @@
 
 **Signal Strength Scores:**
 
-- Buy Score: 3
+- Buy Score: 4
 - Sell Score: 4
-- Short Score: 5
+- Short Score: 2
 
 ---
 
