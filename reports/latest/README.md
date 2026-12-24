@@ -1,7 +1,7 @@
 # Ethereum Price Prediction Report
 
-**Generated:** 2026-12-24 00:00:53 UTC  
-**Current Price:** $1523.93
+**Generated:** 2026-12-24 05:53:57 UTC  
+**Current Price:** $1543.78
 
 ---
 
@@ -11,13 +11,13 @@
 
 **Action:** WAIT - No clear entry signal  
 **Confidence:** LOW  
-**Market Trend:** BULL MARKET
+**Market Trend:** BULLISH
 
 ### Market Metrics
 
 | Metric | Value |
 |:-------|:------|
-| **Current Price** | $1523.93 |
+| **Current Price** | $1543.78 |
 | **Trend** | NEUTRAL |
 | **RSI (14)** | 50.00 (NEUTRAL) |
 | **MACD** | NEUTRAL |
@@ -29,10 +29,10 @@
 
 | Time Horizon | Predicted Price | Change | Target Time |
 |:-------------|:----------------|:-------|:------------|
-| **15min** | $1516.17 | -0.51% | 2026-12-24T00:15:55.845315+00:00 |
-| **30min** | $1516.19 | -0.51% | 2026-12-24T00:30:55.845315+00:00 |
-| **60min** | $1516.24 | -0.50% | 2026-12-24T01:00:55.845315+00:00 |
-| **120min** | $1516.32 | -0.50% | 2026-12-24T02:00:55.845315+00:00 |
+| **15min** | $1534.27 | -0.62% | 2026-12-24T06:09:00.621692+00:00 |
+| **30min** | $1534.72 | -0.59% | 2026-12-24T06:24:00.621692+00:00 |
+| **60min** | $1535.63 | -0.53% | 2026-12-24T06:54:00.621692+00:00 |
+| **120min** | $1537.44 | -0.41% | 2026-12-24T07:54:00.621692+00:00 |
 
 ---
 
@@ -40,27 +40,28 @@
 
 ### Market Trend Assessment
 
-**Overall Trend:** BULL MARKET (Confidence: HIGH)
+**Overall Trend:** BULLISH (Confidence: MEDIUM)
 
 **Trend Components:**
 - Moving Average Alignment: Neutral
 - Price Action: Bullish
 - Momentum: Bullish
-- RSI: 59.00
-- MACD: Bullish
+- RSI: 59.84
+- MACD: Bearish
 
 ### Support and Resistance Levels
 
-**Current Price:** $1525.31
+**Current Price:** $2008.68
 
 **Resistance Levels:**
-- R1: $1541.45 (+1.06%)
-- R2: $1581.22 (+3.67%)
+- R1: $2014.66 (+0.30%)
+- R2: $2051.91 (+2.15%)
+- R3: $2089.38 (+4.02%)
 
 **Support Levels:**
-- S1: $1481.27 (-2.89%)
-- S2: $1448.24 (-5.05%)
-- S3: $1413.19 (-7.35%)
+- S1: $1971.34 (-1.86%)
+- S2: $1939.37 (-3.45%)
+- S3: $1918.17 (-4.51%)
 
 ### Trading Signal
 
@@ -88,13 +89,9 @@
 - U
 - L
 - L
--  
-- M
-- A
-- R
-- K
-- E
-- T
+- I
+- S
+- H
 - .
 -  
 - R
@@ -115,7 +112,7 @@
 - 5
 - 9
 - .
-- 0
+- 8
 - .
 -  
 - M
@@ -124,9 +121,9 @@
 - D
 -  
 - b
-- u
-- l
-- l
+- e
+- a
+- r
 - i
 - s
 - h
@@ -142,39 +139,6 @@
 - r
 - .
 -  
-- P
-- r
-- i
-- c
-- e
--  
-- n
-- e
-- a
-- r
--  
-- u
-- p
-- p
-- e
-- r
--  
-- B
-- o
-- l
-- l
-- i
-- n
-- g
-- e
-- r
--  
-- B
-- a
-- n
-- d
-- .
--  
 - S
 - u
 - p
@@ -188,15 +152,15 @@
 -  
 - $
 - 1
-- 4
-- 8
+- 9
+- 7
 - 1
 - .
-- 2
-- 7
+- 3
+- 4
 -  
 - (
-- 2
+- 1
 - .
 - 9
 - %
@@ -224,18 +188,18 @@
 - t
 -  
 - $
+- 2
+- 0
 - 1
-- 5
 - 4
-- 1
 - .
-- 4
-- 5
+- 6
+- 6
 -  
 - (
-- 1
+- 0
 - .
-- 1
+- 3
 - %
 -  
 - a
@@ -243,96 +207,6 @@
 - o
 - v
 - e
-- )
-- 
-
-- 
-
-- ⚠
-- ️
--  
-- O
-- r
-- i
-- g
-- i
-- n
-- a
-- l
--  
-- B
-- U
-- Y
--  
-- s
-- i
-- g
-- n
-- a
-- l
--  
-- f
-- i
-- l
-- t
-- e
-- r
-- e
-- d
--  
-- o
-- u
-- t
--  
-- d
-- u
-- e
--  
-- t
-- o
--  
-- p
-- o
-- o
-- r
--  
-- R
-- i
-- s
-- k
-- :
-- R
-- e
-- w
-- a
-- r
-- d
--  
-- r
-- a
-- t
-- i
-- o
--  
-- (
-- 0
-- .
-- 3
-- 7
--  
-- <
--  
-- 1
-- .
-- 5
--  
-- m
-- i
-- n
-- i
-- m
-- u
-- m
 - )
 - 
 
@@ -425,9 +299,9 @@
 
 **Signal Strength Scores:**
 
-- Buy Score: 6
-- Sell Score: 0
-- Short Score: 0
+- Buy Score: 4
+- Sell Score: 4
+- Short Score: 2
 
 ---
 
