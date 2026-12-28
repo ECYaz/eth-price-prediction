@@ -1,24 +1,25 @@
 {
   "trend_analysis": {
-    "trend": "BULL MARKET",
-    "confidence": "HIGH",
+    "trend": "NEUTRAL",
+    "confidence": "LOW",
     "ma_alignment": "bullish",
     "price_action": "bullish",
-    "momentum": "bullish",
-    "rsi": 68.78580872631123,
-    "macd_signal": "bullish"
+    "momentum": "bearish",
+    "rsi": 48.676070279633734,
+    "macd_signal": "bearish"
   },
   "support_resistance": {
-    "current_price": 1607.42,
+    "current_price": 1572.49,
     "resistance": [
-      1625.42
+      1586.2475,
+      1614.8766666666668
     ],
     "support": [
       1561.1433333333334,
       1527.98,
       1481.27
     ],
-    "nearest_resistance": 1625.42,
+    "nearest_resistance": 1586.2475,
     "nearest_support": 1561.1433333333334
   },
   "trading_signal": {
@@ -26,16 +27,16 @@
     "action": "WAIT - No clear entry signal",
     "confidence": "LOW",
     "scores": {
-      "buy": 6,
-      "sell": 2,
-      "short": 1
+      "buy": 3,
+      "sell": 4,
+      "short": 2
     },
-    "trend_context": "BULL MARKET",
-    "entry": 1607.42,
-    "stop_loss": 1561.14,
-    "target": 1625.42,
-    "risk_reward": 0.39,
-    "reasoning": "Market trend: BULL MARKET. RSI neutral at 68.8. MACD bullish crossover. Price near upper Bollinger Band. Support at $1561.14 (2.9% below). Resistance at $1625.42 (1.1% above)\n\n\u26a0\ufe0f Original BUY signal filtered out due to poor Risk:Reward ratio (0.39 < 1.5 minimum)\n\nYou are currently OUT OF TRADE. No clear entry opportunity. Wait for a better setup.",
+    "trend_context": "NEUTRAL",
+    "entry": 1561.14,
+    "stop_loss": 1514.31,
+    "target": 1586.25,
+    "risk_reward": 0.54,
+    "reasoning": "Market trend: NEUTRAL. RSI neutral at 48.7. MACD bearish crossover. Support at $1561.14 (0.7% below). Resistance at $1586.25 (0.9% above)\n\nYou are currently OUT OF TRADE. No clear entry opportunity. Wait for a better setup.",
     "user_context": {
       "trade_status": "OUT_OF_TRADE",
       "position": {
@@ -48,18 +49,18 @@
       "notes": "Set trade_status to IN_TRADE when you enter a position, OUT_OF_TRADE when you exit"
     },
     "derivatives_data": {
-      "funding_rate": 5.03068679413e-05,
-      "open_interest": 11355787063.188416,
+      "funding_rate": 1.4094595369e-06,
+      "open_interest": 10893807920.091211,
       "long_short_ratio": null,
-      "fear_greed_index": 16,
+      "fear_greed_index": 13,
       "fear_greed_classification": "Extreme Fear"
     }
   },
   "market_filters": {
     "trend": "up",
-    "trend_strength": 0.9916984964102734,
-    "ma_200": 1531.4816,
-    "near_sr": false,
+    "trend_strength": 0.544163144033398,
+    "ma_200": 1530.8387,
+    "near_sr": true,
     "sr_levels": [
       2492.8673,
       2701.3735,
@@ -69,21 +70,21 @@
     ]
   },
   "derivatives_context": {
-    "funding_rate": 5.03068679413e-05,
-    "open_interest": 11356563306.241316,
+    "funding_rate": 1.4094595369e-06,
+    "open_interest": 10893669455.910011,
     "long_short_ratio": null,
-    "fear_greed_index": 16,
+    "fear_greed_index": 13,
     "fear_greed_classification": "Extreme Fear"
   },
   "defi_signals": {
     "uniswap_v3": {
       "optimal_range_1sigma": [
-        1580.58,
-        1634.26
+        1545.68,
+        1599.3
       ],
       "optimal_range_2sigma": [
-        1553.74,
-        1661.1
+        1518.86,
+        1626.12
       ],
       "projected_fee_apy": null,
       "il_at_10pct": 0.113,
@@ -104,7 +105,7 @@
       "better_protocol": "UNISWAP_V3",
       "better_apy": 0
     },
-    "fear_greed_value": 16,
+    "fear_greed_value": 13,
     "fear_greed_label": "Extreme Fear",
     "gas_gwei": null,
     "gas_label": "LOW",
@@ -128,9 +129,13 @@
       "hour_data": []
     },
     "fear_greed": {
-      "value": 16,
+      "value": 13,
       "label": "Extreme Fear",
       "history": [
+        {
+          "value": 13,
+          "label": "Extreme Fear"
+        },
         {
           "value": 16,
           "label": "Extreme Fear"
@@ -154,10 +159,6 @@
         {
           "value": 12,
           "label": "Extreme Fear"
-        },
-        {
-          "value": 14,
-          "label": "Extreme Fear"
         }
       ]
     },
@@ -166,15 +167,15 @@
       "supply_change": null
     },
     "onchain_momentum": "BULLISH",
-    "fetched_at": "2026-12-27T20:28:58.234639Z"
+    "fetched_at": "2026-12-28T00:43:44.128835Z"
   },
   "signal_score": {
-    "score": 100,
-    "signal": "BUY",
-    "confidence": "HIGH",
+    "score": 40,
+    "signal": "WAIT",
+    "confidence": "LOW",
     "obv_trend": "UP",
-    "stoch_rsi": 1.0,
-    "vwap": 1573.57,
+    "stoch_rsi": 0.0,
+    "vwap": 1575.01,
     "rsi_divergence": "BEARISH"
   },
   "kelly": {
@@ -183,5 +184,5 @@
     "win_rate": 0.55,
     "win_loss_ratio": 1.5
   },
-  "generated_at": "2026-12-27T20:28:58.457299+00:00"
+  "generated_at": "2026-12-28T00:43:44.246880+00:00"
 }
