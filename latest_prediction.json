@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T15:53:55.976776+00:00",
-  "current_price": 1578.18,
+  "timestamp": "2026-12-30T21:54:14.466786+00:00",
+  "current_price": 1571.07,
   "predictions": {
     "15min": {
-      "timestamp": "2026-12-30T16:08:55.976776+00:00",
-      "price": 1577.3035646159542,
-      "change_pct": -0.05553456412106747,
-      "confidence_band": 2.92,
+      "timestamp": "2026-12-30T22:09:14.466786+00:00",
+      "price": 1580.1271931502665,
+      "change_pct": 0.576498383284423,
+      "confidence_band": 8.38,
       "models": {
-        "linear": 1574.0776534653464,
-        "polynomial": 1571.1496835438043,
-        "random_forest": 1577.715702564101,
-        "boosted": 1578.3788683328237
+        "linear": 1569.1454597659763,
+        "polynomial": 1587.9737492275754,
+        "random_forest": 1569.6430000000007,
+        "boosted": 1583.7877709450297
       },
       "boosted_metrics": {
-        "rmse": 3.5892,
-        "directional_accuracy": 46.15,
+        "rmse": 3.7291,
+        "directional_accuracy": 47.12,
         "train_size": 487,
         "test_size": 105,
         "models": [
@@ -23,15 +23,15 @@
           "xgb"
         ],
         "feature_importance": {
-          "close": 427.0,
-          "volume": 106.0,
-          "RSI": 91.0,
-          "MACD": 123.0,
-          "bb_position": 94.0,
-          "obv": 170.0,
-          "stoch_rsi": 122.0,
-          "vwap_distance": 71.0,
-          "atr_14": 89.0,
+          "close": 540.0,
+          "volume": 250.0,
+          "RSI": 167.0,
+          "MACD": 219.0,
+          "bb_position": 192.0,
+          "obv": 266.0,
+          "stoch_rsi": 204.0,
+          "vwap_distance": 173.0,
+          "atr_14": 231.0,
           "gas_price": 0.0,
           "fear_greed": 0.0
         }
@@ -45,19 +45,19 @@
       "weight_source": "boosted_ensemble"
     },
     "30min": {
-      "timestamp": "2026-12-30T16:23:55.976776+00:00",
-      "price": 1576.7960967941722,
-      "change_pct": -0.08768982028842665,
-      "confidence_band": 4.55,
+      "timestamp": "2026-12-30T22:24:14.466786+00:00",
+      "price": 1580.5180338343348,
+      "change_pct": 0.6013757397401048,
+      "confidence_band": 12.97,
       "models": {
-        "linear": 1572.0477821782176,
-        "polynomial": 1567.218875968569,
-        "random_forest": 1577.715702564101,
-        "boosted": 1578.3788683328237
+        "linear": 1570.70882250225,
+        "polynomial": 1601.7610690534354,
+        "random_forest": 1569.6430000000007,
+        "boosted": 1583.7877709450297
       },
       "boosted_metrics": {
-        "rmse": 3.5892,
-        "directional_accuracy": 46.15,
+        "rmse": 3.7291,
+        "directional_accuracy": 47.12,
         "train_size": 487,
         "test_size": 105,
         "models": [
@@ -65,15 +65,15 @@
           "xgb"
         ],
         "feature_importance": {
-          "close": 427.0,
-          "volume": 106.0,
-          "RSI": 91.0,
-          "MACD": 123.0,
-          "bb_position": 94.0,
-          "obv": 170.0,
-          "stoch_rsi": 122.0,
-          "vwap_distance": 71.0,
-          "atr_14": 89.0,
+          "close": 540.0,
+          "volume": 250.0,
+          "RSI": 167.0,
+          "MACD": 219.0,
+          "bb_position": 192.0,
+          "obv": 266.0,
+          "stoch_rsi": 204.0,
+          "vwap_distance": 173.0,
+          "atr_14": 231.0,
           "gas_price": 0.0,
           "fear_greed": 0.0
         }
@@ -87,19 +87,19 @@
       "weight_source": "boosted_ensemble"
     },
     "60min": {
-      "timestamp": "2026-12-30T16:53:55.976776+00:00",
-      "price": 1575.7811611506077,
-      "change_pct": -0.15200033262317383,
-      "confidence_band": 8.25,
+      "timestamp": "2026-12-30T22:54:14.466786+00:00",
+      "price": 1581.2997152024716,
+      "change_pct": 0.651130452651483,
+      "confidence_band": 27.0,
       "models": {
-        "linear": 1567.9880396039603,
-        "polynomial": 1558.1691756380314,
-        "random_forest": 1577.715702564101,
-        "boosted": 1578.3788683328237
+        "linear": 1573.8355479747972,
+        "polynomial": 1636.9756818861474,
+        "random_forest": 1569.6430000000007,
+        "boosted": 1583.7877709450297
       },
       "boosted_metrics": {
-        "rmse": 3.5892,
-        "directional_accuracy": 46.15,
+        "rmse": 3.7291,
+        "directional_accuracy": 47.12,
         "train_size": 487,
         "test_size": 105,
         "models": [
@@ -107,15 +107,15 @@
           "xgb"
         ],
         "feature_importance": {
-          "close": 427.0,
-          "volume": 106.0,
-          "RSI": 91.0,
-          "MACD": 123.0,
-          "bb_position": 94.0,
-          "obv": 170.0,
-          "stoch_rsi": 122.0,
-          "vwap_distance": 71.0,
-          "atr_14": 89.0,
+          "close": 540.0,
+          "volume": 250.0,
+          "RSI": 167.0,
+          "MACD": 219.0,
+          "bb_position": 192.0,
+          "obv": 266.0,
+          "stoch_rsi": 204.0,
+          "vwap_distance": 173.0,
+          "atr_14": 231.0,
           "gas_price": 0.0,
           "fear_greed": 0.0
         }
@@ -129,19 +129,19 @@
       "weight_source": "boosted_ensemble"
     },
     "120min": {
-      "timestamp": "2026-12-30T17:53:55.976776+00:00",
-      "price": 1573.751289863479,
-      "change_pct": -0.2806213572926394,
-      "confidence_band": 17.53,
+      "timestamp": "2026-12-30T23:54:14.466786+00:00",
+      "price": 1582.8630779387454,
+      "change_pct": 0.7506398784742536,
+      "confidence_band": 69.53,
       "models": {
-        "linear": 1559.8685544554455,
-        "polynomial": 1535.3174342566904,
-        "random_forest": 1577.715702564101,
-        "boosted": 1578.3788683328237
+        "linear": 1580.0889989198918,
+        "polynomial": 1737.964800275537,
+        "random_forest": 1569.6430000000007,
+        "boosted": 1583.7877709450297
       },
       "boosted_metrics": {
-        "rmse": 3.5892,
-        "directional_accuracy": 46.15,
+        "rmse": 3.7291,
+        "directional_accuracy": 47.12,
         "train_size": 487,
         "test_size": 105,
         "models": [
@@ -149,15 +149,15 @@
           "xgb"
         ],
         "feature_importance": {
-          "close": 427.0,
-          "volume": 106.0,
-          "RSI": 91.0,
-          "MACD": 123.0,
-          "bb_position": 94.0,
-          "obv": 170.0,
-          "stoch_rsi": 122.0,
-          "vwap_distance": 71.0,
-          "atr_14": 89.0,
+          "close": 540.0,
+          "volume": 250.0,
+          "RSI": 167.0,
+          "MACD": 219.0,
+          "bb_position": 192.0,
+          "obv": 266.0,
+          "stoch_rsi": 204.0,
+          "vwap_distance": 173.0,
+          "atr_14": 231.0,
           "gas_price": 0.0,
           "fear_greed": 0.0
         }
@@ -230,7 +230,7 @@
       "supply_change": null
     },
     "onchain_momentum": "BULLISH",
-    "fetched_at": "2026-12-30T15:53:55.976736Z"
+    "fetched_at": "2026-12-30T21:54:14.466750Z"
   },
   "model_scores": {
     "linear": 0.5,
@@ -249,9 +249,9 @@
     "macd": 0.0,
     "macd_signal": "NEUTRAL",
     "bb_position": "MIDDLE",
-    "current_price": 1578.18,
-    "sma_20": 1578.18,
-    "bb_upper": 1609.7436,
-    "bb_lower": 1546.6164
+    "current_price": 1571.07,
+    "sma_20": 1571.07,
+    "bb_upper": 1602.4913999999999,
+    "bb_lower": 1539.6486
   }
 }
