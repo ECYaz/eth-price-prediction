@@ -1,7 +1,7 @@
 # Ethereum Price Prediction Report
 
-**Generated:** 2026-12-29 18:38:01 UTC  
-**Current Price:** $1530.66
+**Generated:** 2026-12-30 00:13:25 UTC  
+**Current Price:** $1539.64
 
 ---
 
@@ -11,13 +11,13 @@
 
 **Action:** WAIT - No clear entry signal  
 **Confidence:** LOW  
-**Market Trend:** BULLISH
+**Market Trend:** BEARISH
 
 ### Market Metrics
 
 | Metric | Value |
 |:-------|:------|
-| **Current Price** | $1530.66 |
+| **Current Price** | $1539.64 |
 | **Trend** | NEUTRAL |
 | **RSI (14)** | 50.00 (NEUTRAL) |
 | **MACD** | NEUTRAL |
@@ -29,10 +29,10 @@
 
 | Time Horizon | Predicted Price | Change | Target Time |
 |:-------------|:----------------|:-------|:------------|
-| **15min** | $1554.94 | +1.59% | 2026-12-29T18:53:05.208263+00:00 |
-| **30min** | $1554.29 | +1.54% | 2026-12-29T19:08:05.208263+00:00 |
-| **60min** | $1552.98 | +1.46% | 2026-12-29T19:38:05.208263+00:00 |
-| **120min** | $1550.37 | +1.29% | 2026-12-29T20:38:05.208263+00:00 |
+| **15min** | $1533.40 | -0.41% | 2026-12-30T00:28:28.420277+00:00 |
+| **30min** | $1533.47 | -0.40% | 2026-12-30T00:43:28.420277+00:00 |
+| **60min** | $1533.62 | -0.39% | 2026-12-30T01:13:28.420277+00:00 |
+| **120min** | $1533.91 | -0.37% | 2026-12-30T02:13:28.420277+00:00 |
 
 ---
 
@@ -40,28 +40,27 @@
 
 ### Market Trend Assessment
 
-**Overall Trend:** BULLISH (Confidence: MEDIUM)
+**Overall Trend:** BEARISH (Confidence: MEDIUM)
 
 **Trend Components:**
 - Moving Average Alignment: Neutral
 - Price Action: Bullish
-- Momentum: Bullish
-- RSI: 59.84
+- Momentum: Bearish
+- RSI: 31.94
 - MACD: Bearish
 
 ### Support and Resistance Levels
 
-**Current Price:** $2008.68
+**Current Price:** $1536.97
 
 **Resistance Levels:**
-- R1: $2014.66 (+0.30%)
-- R2: $2051.91 (+2.15%)
-- R3: $2089.38 (+4.02%)
+- R1: $1583.30 (+3.01%)
+- R2: $1614.88 (+5.07%)
 
 **Support Levels:**
-- S1: $1971.34 (-1.86%)
-- S2: $1939.37 (-3.45%)
-- S3: $1918.17 (-4.51%)
+- S1: $1524.81 (-0.79%)
+- S2: $1481.27 (-3.62%)
+- S3: $1445.28 (-5.97%)
 
 ### Trading Signal
 
@@ -86,9 +85,9 @@
 - :
 -  
 - B
-- U
-- L
-- L
+- E
+- A
+- R
 - I
 - S
 - H
@@ -109,10 +108,10 @@
 - a
 - t
 -  
-- 5
-- 9
+- 3
+- 1
 - .
-- 8
+- 9
 - .
 -  
 - M
@@ -139,6 +138,39 @@
 - r
 - .
 -  
+- P
+- r
+- i
+- c
+- e
+-  
+- n
+- e
+- a
+- r
+-  
+- l
+- o
+- w
+- e
+- r
+-  
+- B
+- o
+- l
+- l
+- i
+- n
+- g
+- e
+- r
+-  
+- B
+- a
+- n
+- d
+- .
+-  
 - S
 - u
 - p
@@ -152,17 +184,17 @@
 -  
 - $
 - 1
-- 9
-- 7
-- 1
-- .
-- 3
+- 5
+- 2
 - 4
+- .
+- 8
+- 1
 -  
 - (
-- 1
+- 0
 - .
-- 9
+- 8
 - %
 -  
 - b
@@ -188,18 +220,18 @@
 - t
 -  
 - $
-- 2
-- 0
 - 1
-- 4
-- .
-- 6
-- 6
--  
-- (
-- 0
+- 5
+- 8
+- 3
 - .
 - 3
+- 0
+-  
+- (
+- 3
+- .
+- 0
 - %
 -  
 - a
@@ -299,9 +331,9 @@
 
 **Signal Strength Scores:**
 
-- Buy Score: 4
-- Sell Score: 4
-- Short Score: 2
+- Buy Score: 3
+- Sell Score: 2
+- Short Score: 4
 
 ---
 
